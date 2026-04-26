@@ -8,7 +8,7 @@ declare global {
   }
 }
 
-export const FB_PIXEL_ID = '786099404364664';
+export const FB_PIXEL_ID = '956246347051371';
 
 /**
  * Tracks a standard Facebook event
@@ -36,7 +36,12 @@ export const trackCustomEvent = (eventName: string, options = {}) => {
 export const fbPixelEvents = {
   pageView: () => trackEvent('PageView'),
   initiateCheckout: (value?: number, currency = 'BRL') => 
-    trackEvent('InitiateCheckout', { value, currency }),
+    trackEvent('InitiateCheckout', { 
+      value, 
+      currency,
+      content_name: 'Venda Tudo',
+      content_category: 'Alfabetização'
+    }),
   lead: (contentName?: string) => 
     trackEvent('Lead', { content_name: contentName }),
   purchase: (value: number, currency = 'BRL') => 

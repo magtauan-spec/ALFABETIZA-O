@@ -73,15 +73,6 @@ export default function App() {
 
 
           <div className="mb-12 flex justify-center">
-            <img 
-              src="https://i.imgur.com/VYWNcsO.png" 
-              alt="Promoção Alfabetização" 
-              className="w-full max-w-[600px] rounded-3xl shadow-2xl border-4 border-white"
-              referrerPolicy="no-referrer"
-            />
-          </div>
-
-          <div className="mb-12 flex justify-center">
             <motion.button 
               animate={{ scale: [1, 1.05, 1] }}
               transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
@@ -93,6 +84,15 @@ export default function App() {
             >
               <span>👇 Quero Acessar Agora 👇</span>
             </motion.button>
+          </div>
+
+          <div className="mb-12 flex justify-center">
+            <img 
+              src="https://i.imgur.com/hMyzbqj.jpeg" 
+              alt="Promoção Alfabetização" 
+              className="w-full max-w-[600px] rounded-3xl shadow-2xl border-4 border-white"
+              referrerPolicy="no-referrer"
+            />
           </div>
         </div>
 
@@ -272,7 +272,7 @@ export default function App() {
             <motion.button 
               onClick={() => {
                 fbPixelEvents.initiateCheckout(9.9);
-                window.location.href = 'https://pay.cakto.com.br/r9dpk4x';
+                window.location.href = 'https://pay.cakto.com.br/37h9chz';
               }}
               animate={{ scale: [1, 1.03, 1] }}
               transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
@@ -367,7 +367,7 @@ export default function App() {
                 <motion.button 
                   onClick={() => {
                     fbPixelEvents.initiateCheckout(27);
-                    window.location.href = 'https://pay.cakto.com.br/34dk2hm_857502';
+                    window.location.href = 'https://pay.cakto.com.br/y4tarx6';
                   }}
                   animate={{ scale: [1, 1.05, 1] }}
                   transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
